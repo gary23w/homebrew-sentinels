@@ -9,22 +9,22 @@
 class Garrett < Formula
   desc "Agent of sentinels: host intrusion sentinel that stops what it catches"
   homepage "https://github.com/gary23w/sentinels"
-  version "1.9.3"
+  version "1.9.4"
   license "MIT"
 
   on_macos do
-    url "https://github.com/gary23w/sentinels/releases/download/v1.9.3/garrett-macos.tar.gz"
-    sha256 "99f722154ee6a9ad1d44e1a09f7db9fff63852faf02d1ab294df1d18edc319c0"
+    url "https://github.com/gary23w/sentinels/releases/download/v1.9.4/garrett-macos.tar.gz"
+    sha256 "b4c7de063ab36e377b4229d92d566f87e51c8d3ac5a738b87a001e2314fddd4a"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gary23w/sentinels/releases/download/v1.9.3/garrett-linux-x86_64.tar.gz"
-      sha256 "a415eb41f6ba2556b4a2bafc03b44821aa7be436a38c6592652d7b3cdc6aa690"
+      url "https://github.com/gary23w/sentinels/releases/download/v1.9.4/garrett-linux-x86_64.tar.gz"
+      sha256 "ce3d4e89106eeb0d8e0d0096efe7fbd47c84d4a0d947acc9edb12c036d2d3949"
     end
     on_arm do
-      url "https://github.com/gary23w/sentinels/releases/download/v1.9.3/garrett-linux-aarch64.tar.gz"
-      sha256 "10e387a05964740a0bc838f2b08a4a466b47daec879f3f7df365bb1f381817d0"
+      url "https://github.com/gary23w/sentinels/releases/download/v1.9.4/garrett-linux-aarch64.tar.gz"
+      sha256 "dcc807de7e617f3a26715e5a84917814dbb7839875a4ff7e2827ef6736dc48fd"
     end
   end
 
